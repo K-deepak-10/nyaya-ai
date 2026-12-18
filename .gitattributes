@@ -1,0 +1,3 @@
+# Keep PDFs byte-for-byte. A text-mode conversion destroyed the original law_data.pdf.
+*.pdf binary
+*.jsonl text eol=lf

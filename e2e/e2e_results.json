@@ -1,0 +1,230 @@
+[
+  {
+    "check": "status pill shows Connected",
+    "pass": true
+  },
+  {
+    "check": "six suggested questions",
+    "pass": true
+  },
+  {
+    "check": "disclaimer visible",
+    "pass": true
+  },
+  {
+    "check": "loading indicator shown while waiting",
+    "pass": true
+  },
+  {
+    "check": "grounded banner shown",
+    "pass": true
+  },
+  {
+    "check": "heading rendered",
+    "pass": true
+  },
+  {
+    "check": "ordered list rendered",
+    "pass": true
+  },
+  {
+    "check": "table rendered with header row",
+    "pass": true
+  },
+  {
+    "check": "blockquote rendered",
+    "pass": true
+  },
+  {
+    "check": "bold rendered as <strong>",
+    "pass": true
+  },
+  {
+    "check": "inline code rendered",
+    "pass": true
+  },
+  {
+    "check": "no literal markdown/entity junk",
+    "pass": true
+  },
+  {
+    "check": "citation buttons rendered",
+    "pass": true
+  },
+  {
+    "check": "invented [S9] marker removed by backend",
+    "pass": true
+  },
+  {
+    "check": "unverified Section 999 flagged",
+    "pass": true
+  },
+  {
+    "check": "source card names Act, section and page",
+    "pass": true
+  },
+  {
+    "check": "source card shows as-on date",
+    "pass": true
+  },
+  {
+    "check": "clicking citation opens the real statute passage",
+    "pass": true
+  },
+  {
+    "check": "copy puts answer + sources on the clipboard",
+    "pass": true
+  },
+  {
+    "check": "copy button gives feedback",
+    "pass": true
+  },
+  {
+    "check": "follow-up sends prior turns as history",
+    "pass": true
+  },
+  {
+    "check": "history is trimmed to the server limit",
+    "pass": true
+  },
+  {
+    "check": "out-of-scope shows 'no relevant passage' banner",
+    "pass": true
+  },
+  {
+    "check": "out-of-scope shows no Sources",
+    "pass": true
+  },
+  {
+    "check": "urgent message shows 112 and helplines",
+    "pass": true
+  },
+  {
+    "check": "backend failure shows friendly error (no raw JSON/stack)",
+    "pass": true
+  },
+  {
+    "check": "retry button offered",
+    "pass": true
+  },
+  {
+    "check": "retry re-sends once, history has no duplicate of the failed question",
+    "pass": true
+  },
+  {
+    "check": "send disabled for whitespace-only input",
+    "pass": true
+  },
+  {
+    "check": "character counter appears near the limit",
+    "pass": true
+  },
+  {
+    "check": "Shift+Enter makes a new line without sending",
+    "pass": true
+  },
+  {
+    "check": "conversation history survives a page reload",
+    "pass": true
+  },
+  {
+    "check": "opening a saved conversation restores its messages",
+    "pass": true
+  },
+  {
+    "check": "deleting a conversation removes it",
+    "pass": true
+  },
+  {
+    "check": "UI switches to Tamil",
+    "pass": true
+  },
+  {
+    "check": "html lang attribute follows language",
+    "pass": true
+  },
+  {
+    "check": "Tamil mode sends language=ta and an English search question",
+    "pass": true
+  },
+  {
+    "check": "user bubble shows the Tamil text",
+    "pass": true
+  },
+  {
+    "check": "Tamil answer rendered with Tamil banner",
+    "pass": true
+  },
+  {
+    "check": "Tamil-script question is accepted and answered",
+    "pass": true
+  },
+  {
+    "check": "help modal lists helplines and official links",
+    "pass": true
+  },
+  {
+    "check": "Escape closes the modal",
+    "pass": true
+  },
+  {
+    "check": "chat log is an aria-live region",
+    "pass": true
+  },
+  {
+    "check": "every icon-only button has an accessible name",
+    "pass": true
+  },
+  {
+    "check": "textarea has a label",
+    "pass": true
+  },
+  {
+    "check": "no uncaught page errors",
+    "pass": true
+  },
+  {
+    "check": "no console errors (excluding blocked web-fonts)",
+    "pass": true
+  },
+  {
+    "check": "no failed network requests other than web-fonts",
+    "pass": true
+  },
+  {
+    "check": "[mobile] sidebar is hidden at first load",
+    "pass": true
+  },
+  {
+    "check": "[mobile] welcome + suggestions visible without sidebar covering",
+    "pass": true
+  },
+  {
+    "check": "[mobile] no horizontal page scroll",
+    "pass": true
+  },
+  {
+    "check": "[mobile] wide table scrolls inside its own container",
+    "pass": true
+  },
+  {
+    "check": "[mobile] composer is inside the viewport",
+    "pass": true
+  },
+  {
+    "check": "[mobile] send button is a comfortable touch target (>=40px)",
+    "pass": true
+  },
+  {
+    "check": "[mobile] hamburger opens the drawer",
+    "pass": true
+  },
+  {
+    "check": "[mobile] tapping outside closes the drawer",
+    "pass": true
+  },
+  {
+    "check": "[mobile] no page errors",
+    "pass": true
+  }
+]

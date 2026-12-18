@@ -1,0 +1,11 @@
+{
+  "_comment": "Registry of legal documents. Every PDF in this folder MUST be listed here; unlisted PDFs make ingestion fail (they are never silently skipped). source_url is optional: fill it in only with a URL you have verified yourself.",
+  "documents": [
+    {"file": "constitution_of_india.pdf", "doc_id": "constitution", "act": "Constitution of India", "short": "Constitution", "unit": "Article", "aliases": ["constitution", "coi", "indian constitution"], "source_url": null},
+    {"file": "bns_2023.pdf", "doc_id": "bns", "act": "Bharatiya Nyaya Sanhita, 2023", "short": "BNS", "unit": "Section", "aliases": ["bns", "bharatiya nyaya sanhita"], "source_url": null},
+    {"file": "bnss_2023.pdf", "doc_id": "bnss", "act": "Bharatiya Nagarik Suraksha Sanhita, 2023", "short": "BNSS", "unit": "Section", "aliases": ["bnss", "bharatiya nagarik suraksha sanhita"], "source_url": null},
+    {"file": "bsa_2023.pdf", "doc_id": "bsa", "act": "Bharatiya Sakshya Adhiniyam, 2023", "short": "BSA", "unit": "Section", "aliases": ["bsa", "bharatiya sakshya adhiniyam"], "source_url": null},
+    {"file": "information_technology_act.pdf", "doc_id": "it_act", "act": "Information Technology Act, 2000", "short": "IT Act", "unit": "Section", "aliases": ["it act", "information technology act", "itact", "it act 2000"], "source_url": null},
+    {"file": "consumer_protection_act.pdf", "doc_id": "cpa", "act": "Consumer Protection Act, 2019", "short": "CPA 2019", "unit": "Section", "aliases": ["cpa", "consumer protection act", "consumer protection act 2019"], "source_url": null}
+  ]
+}

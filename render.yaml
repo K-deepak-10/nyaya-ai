@@ -1,0 +1,23 @@
+# Render Blueprint. In Render: New -> Blueprint -> pick this repository.
+services:
+  - type: web
+    name: nyaya-ai-api
+    runtime: python
+    rootDir: backend
+    plan: free
+    buildCommand: pip install -r requirements.txt && python -m app.ingest
+    startCommand: uvicorn main:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /api/healthz
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.12.3
+      - key: APP_ENV
+        value: production
+      - key: GROQ_MODEL
+        value: openai/gpt-oss-20b
+      - key: TRUST_PROXY
+        value: "true"
+      - key: GROQ_API_KEY      # paste the key in the Render dashboard; never commit it
+        sync: false
+      - key: FRONTEND_ORIGINS  # your Vercel URL, e.g. https://nyaya-ai.vercel.app (no trailing slash)
+        sync: false
